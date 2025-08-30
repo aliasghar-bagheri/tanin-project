@@ -1,0 +1,255 @@
+@import url('https://cdn.jsdelivr.net/npm/vazir-font@30.1.0/dist/font-face.css');
+
+body {
+  font-family: 'Vazir', Arial, sans-serif;
+  direction: rtl;
+  padding: 10px;
+  margin: 0;
+  background-color: #f9f9f9;
+  font-size: 11px;
+}
+
+.invoice {
+  max-width: 800px;
+  margin: 0 auto;
+  border: 1px solid #000;
+  padding: 5px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.header-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  justify-content: start;
+}
+
+.header .title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  flex: 1;
+}
+
+.header .date {
+  text-align: left;
+  font-size: 11px;
+}
+
+.section-title {
+  background-color: #fff;
+  border: 1px solid #000;
+  border-radius: 8px;
+  padding: 2px;
+  text-align: center;
+  font-weight: bold;
+  margin: 4px 0;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3px;
+  margin-bottom: 6px;
+  border: 1px solid #000;
+  border-radius: 8px;
+  padding: 4px;
+  background-color: #fff;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2px;
+}
+
+.info-item .label {
+  font-weight: bold;
+  margin-left: 3px;
+  font-size: 9px;
+  white-space: nowrap;
+  min-width: 50px;
+}
+
+.info-item .value {
+  font-size: 9px;
+  padding: 1px 2px;
+  background-color: #f9f9f9;
+  min-height: 12px;
+  flex: 1;
+}
+
+.info-item.full-width {
+  grid-column: span 4;
+}
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 8px;
+  font-size: 9px;
+  table-layout: fixed;
+}
+
+.products-table th,
+.products-table td {
+  border: 1px solid #000;
+  padding: 3px 2px;
+  text-align: center;
+  white-space: normal;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.products-table th {
+  background-color: #fff;
+  font-weight: bold;
+  color: #000;
+  font-size: 8px;
+}
+
+.products-table th:nth-child(1),
+.products-table td:nth-child(1) {
+  width: 3%;
+}
+.products-table th:nth-child(2),
+.products-table td:nth-child(2) {
+  width: 6%;
+}
+.products-table th:nth-child(3),
+.products-table td:nth-child(3) {
+  width: 14%;
+}
+.products-table th:nth-child(4),
+.products-table td:nth-child(4) {
+  width: 5%;
+}
+.products-table th:nth-child(5),
+.products-table td:nth-child(5) {
+  width: 6%;
+}
+.products-table th:nth-child(6),
+.products-table td:nth-child(6) {
+  width: 10%;
+}
+.products-table th:nth-child(7),
+.products-table td:nth-child(7) {
+  width: 10%;
+}
+.products-table th:nth-child(8),
+.products-table td:nth-child(8) {
+  width: 10%;
+}
+.products-table th:nth-child(9),
+.products-table td:nth-child(9) {
+  width: 10%;
+}
+.products-table th:nth-child(10),
+.products-table td:nth-child(10) {
+  width: 10%;
+}
+.products-table th:nth-child(11),
+.products-table td:nth-child(11) {
+  width: 16%;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.footer-left,
+.footer-right {
+  width: 48%;
+}
+
+.signature-area {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  border-top: 1px solid #000;
+}
+
+.signature-box {
+  width: 48%;
+  padding-top: 4px;
+  text-align: center;
+  font-size: 10px;
+}
+
+.checkbox-area {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.checkbox {
+  width: 12px;
+  height: 12px;
+  border: 1px solid #000;
+  margin-left: 4px;
+  display: inline-block;
+}
+
+.notes {
+  border: 1px solid #000;
+  padding: 4px;
+  min-height: 35px;
+}
+
+.grid-background {
+  background-image: linear-gradient(#f5f5f5 1px, transparent 1px),
+    linear-gradient(90deg, #f5f5f5 1px, transparent 1px);
+  background-size: 15px 15px;
+}
+
+@media print {
+  body {
+    background-color: white;
+    font-size: 9px;
+  }
+
+  .invoice {
+    box-shadow: none;
+    border: 1px solid #000;
+    padding: 4px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .no-print {
+    display: none;
+  }
+
+  .products-table {
+    page-break-inside: avoid;
+    width: 100%;
+    font-size: 8px;
+  }
+
+  .products-table th {
+    font-size: 7px;
+  }
+
+  .section-title,
+  .info-grid,
+  .footer {
+    page-break-inside: avoid;
+  }
+}
